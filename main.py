@@ -1,4 +1,4 @@
-from FMRModule import FilterX, MapX, ReduceX                #import required Modules
+from functional_utils import FilterX, MapX, ReduceX                #import required Modules
 
 ChkEven = lambda no : (no%2 == 0)
 
