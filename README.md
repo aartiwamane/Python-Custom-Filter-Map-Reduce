@@ -29,8 +29,8 @@ This project demonstrates a custom implementation of Python's built-in **Filter*
 ```
 Python-Custom-Filter-Map-Reduce/
 │
-├── FMRModule.py      # Custom Filter, Map & Reduce functions
-├── CustumFMR.py      # Driver program
+├── functional_utils.py      # Custom Filter, Map & Reduce functions
+├── main.py      # Driver program
 └── README.md
 ```
 
